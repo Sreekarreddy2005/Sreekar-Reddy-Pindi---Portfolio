@@ -10,16 +10,15 @@ import { Showcase } from "@/components/Showcase";
 import { TornEdge } from "@/components/TornEdge";
 import { projects } from "@/content/projects";
 import { links, person } from "@/content/site";
-import { solutions } from "@/content/solutions";
 import { articles } from "@/content/writing";
 
 export default function Home() {
   const engineering = projects.filter((p) => p.type === "Engineering");
   const proof = [
-    ["/solutions/", "CyberAscent", `Marketing operations, ${solutions.length} solution stories`],
-    ["/work/baagupadu/", "Baagupadu", "Multi-agent product"],
-    ["/work/ai-workspace/", "AI Workspace", "Task orchestration"],
-    ["/research/", "Research", "Applied AI and databases"],
+    ["/solutions/", "US client engagement", "Marketing automation for CyberAscent"],
+    ["/work/baagupadu/", "Baagupadu", "My multi-agent product"],
+    ["/work/ai-workspace/", "AI Workspace", "Multi-agent task orchestration"],
+    ["/research/", "Published research", "Springer, LNCS 17355"],
   ];
   return (
     <>
@@ -27,11 +26,11 @@ export default function Home() {
 
       <section className="statement" id="statement" aria-labelledby="statement-title">
         <div className="wrap">
-          <p className="badge"><span aria-hidden />{person.role} · Co-founder, {person.company}</p>
+          <p className="badge"><span aria-hidden />{person.headline}</p>
           <div className="statement-grid">
             <div>
               <h2 id="statement-title">I build AI systems around <em>the way your team works.</em></h2>
-              <p>I work with founders and operations teams to find where work gets stuck. Then I build the software that moves it forward, from a marketing brief awaiting approval to an enquiry that needs a human reply.</p>
+              <p>I help founders, business owners and technology leaders in India and the United States decide where AI is worth using, then design the system and see it built. From a campaign awaiting approval to an enquiry that needs a human reply, I start with how the work runs today.</p>
             </div>
             <div className="statement-actions">
               <Link className="button" href="/solutions/">Explore business solutions <FiArrowUpRight aria-hidden /></Link>
@@ -52,7 +51,7 @@ export default function Home() {
       <section className="section wrap" aria-labelledby="solutions-title">
         <div className="section-head">
           <h2 id="solutions-title" className="display">Business solutions, <em>one step at a time.</em></h2>
-          <p>Five parts of one marketing workflow. Each can be taken on separately.</p>
+          <p>Five solutions from one marketing automation engagement for a US-based client. Each can be adopted on its own.</p>
         </div>
         <SolutionIndex heading="h3" />
       </section>
@@ -120,9 +119,9 @@ export default function Home() {
             sizes="(max-width: 900px) 320px, 360px" width={960} height={1200} loading="lazy" alt={`Portrait of ${person.name}`} />
         </div>
         <div>
-          <p className="big">I’m an AI solutions architect in India. I design AI solutions for businesses, starting with how the work is really done and ending with a system the team can use and check.</p>
-          <p>My strength is turning a business problem into an architecture. I study the workflow, the people in it, the data it depends on and the points where work stalls, repeats or goes wrong. Then I decide what each step needs: a simple rule, a single model, several agents working together, or a person’s judgement.</p>
-          <p>I approach every solution like an audit. I ask what happens today, who approves what, what happens when a step fails and how anyone would know the result is correct. Those questions shape the design before any code is written, and I keep asking them while I build.</p>
+          <p className="big">I’m an Enterprise AI Solutions Specialist, an entrepreneur and a published researcher. I work out where AI belongs in a business, design the system around it and take ownership of building it properly.</p>
+          <p>I have worked with Indian and US-based businesses, from first conversations and requirements through proposals, presentations and commercial discussions to solution design. For CyberAscent, a US cybersecurity training business, I designed a marketing workflow in which AI prepares the drafts and a person approves them before anything is published.</p>
+          <p>As Co-Founder and Chief AI Architect at Baagupadu, I am responsible for the AI architecture of a multi-agent product. The same questions guide my client work: what a model should decide, what a plain rule should, where a person must stay in charge and how the system recovers when a step fails.</p>
           <dl className="decisions about-method">
             <div><dt>Audit the business</dt><dd>Map the current process and find the delays, manual hand-offs, risks and missing information.</dd></div>
             <div><dt>Review the opportunity</dt><dd>Check where AI would genuinely help, where ordinary software is enough and what should stay with a person.</dd></div>

@@ -3,7 +3,7 @@ import { Contact } from "@/components/Contact";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Describe one workflow, what happens today and what you would like to improve.",
+  description: "Discuss an enterprise AI solution, a product collaboration or research with Sreekar Reddy Pindi.",
   alternates: { canonical: "/contact/" },
 };
 

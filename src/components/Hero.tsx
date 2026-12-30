@@ -36,7 +36,7 @@ export function Hero() {
       <div className="hero-intro">
         <p className="hero-place"><span aria-hidden />Applied AI · {person.location}</p>
         <p className="hero-hello">Hi, I’m <em>{person.firstName}.</em></p>
-        <p>I design AI systems for growing businesses.</p>
+        <p>{person.role}, turning business problems into working AI systems.</p>
       </div>
 
       <a className="hero-cue" href="#statement">

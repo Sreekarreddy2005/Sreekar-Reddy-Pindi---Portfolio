@@ -102,7 +102,7 @@ export function Contact({ as: Heading = "h2" }: { as?: "h1" | "h2" }) {
     <section className="contact section wrap" id="contact" aria-labelledby="contact-title">
       <div>
         <Heading id="contact-title" className="display">Which part of your business still depends on <em>someone chasing the next step?</em></Heading>
-        <p>Describe one workflow, what happens today and what you would like to improve.</p>
+        <p>Tell me the business problem: what happens today, where it stalls and what a good result would look like. I work with clients in India and abroad.</p>
         <dl className="identity">
           <div><dt>Name</dt><dd>{person.name}</dd></div>
           <div><dt>Email</dt><dd><a href={`mailto:${person.email}`}>{person.email}</a></dd></div>

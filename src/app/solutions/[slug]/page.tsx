@@ -33,9 +33,10 @@ export default async function Page({ params }: Props) {
           <div><dt>Status</dt><dd>{s.status}, sample data</dd></div>
           <div><dt>Part of</dt><dd><Link href="/work/#engagement">{engagement.client} marketing workflow</Link></dd></div>
           <div><dt>Area</dt><dd>{s.category}</dd></div>
+          <div><dt>Client context</dt><dd>{engagement.context}</dd></div>
         </dl>
 
-        <section className="case split"><h2>The business problem</h2><div><p className="big">{s.problem}</p><p><strong>Who feels it:</strong> {s.affected}</p></div></section>
+        <section className="case split"><h2>The business problem</h2><div><p className="big">{s.problem}</p><p><strong>Who feels it:</strong> {s.affected}</p><p><strong>Business value:</strong> {s.value}</p></div></section>
 
         <SolutionDemo slug={s.slug} />
 
@@ -58,8 +59,8 @@ export default async function Page({ params }: Props) {
         </section>
         {s.results && <section className="case split"><h2>Measured results</h2><ul>{s.results.map((r) => <li key={r}>{r}</li>)}</ul></section>}
         <details className="tech">
-          <summary>Technical view: proposed safeguards</summary>
-          <ul>{s.technical.map((t) => <li key={t}>{t}</li>)}</ul>
+          <summary>Technical view: proposed reliability and scale</summary>
+          <ul>{[...s.technical, s.scale].map((t) => <li key={t}>{t}</li>)}</ul>
         </details>
 
         <div className="cta">

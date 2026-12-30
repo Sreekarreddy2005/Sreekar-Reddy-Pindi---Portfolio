@@ -14,6 +14,8 @@ export type Solution = {
   problem: string;
   affected: string;
   role: string;
+  value: string;
+  scale: string;
   designed: string[];
   map: string[];
   decision: { chose: string; rejected: string; tradeoff: string };
@@ -26,26 +28,29 @@ export type Solution = {
 export const engagement = {
   id: "marketing-workflow",
   client: "CyberAscent",
-  title: "A marketing workflow with review between draft and publication",
-  statement: "I designed a marketing workflow for CyberAscent that puts review between AI-generated drafts and publication.",
+  context: "US-based cybersecurity training business",
+  title: "Enterprise marketing automation for a US-based training business",
+  statement: "For CyberAscent, a US-based cybersecurity training business, I designed an AI-assisted marketing workflow that puts human review between generated drafts and publication.",
   milestone: "I worked on the solution through its Wave 4 development milestone.",
-  note: "The five stories below are one engagement, not five contracts. Each is shown as a solution design with invented data.",
+  note: "The five solutions below are parts of one engagement, not five contracts. Each is shown as a solution design with invented data.",
 };
 
-const role = "Solution design and architecture";
+const role = "Requirement analysis, solution design and architecture";
 
 export const solutions: Solution[] = [
   {
     slug: "social-campaigns",
-    title: "Social campaign planning and review",
+    title: "Multi-channel campaign automation with human approval",
     short: "Campaign review",
     category: "Marketing operations",
     status: "Solution design",
-    summary: "One brief becomes a draft per channel, and an editor can send back just the one that needs work.",
+    summary: "One factual brief becomes a draft for each channel, and an editor can return just the one that needs work.",
     tags: ["Draft generation", "Version approval", "Audit log"],
     problem: "A campaign brief turns into several posts, and each channel needs its own wording. Claims slip in that nobody agreed to.",
     affected: "The marketer writing the posts and the person who answers for what the company says.",
     role,
+    value: "Intended to shorten drafting while keeping the business in control of every public claim.",
+    scale: "New channels are added as separate draft tracks with their own history, so a failure in one does not hold back the others.",
     designed: [
       "A single factual brief that every draft is generated from.",
       "A separate version history for each channel.",
@@ -67,15 +72,17 @@ export const solutions: Solution[] = [
   },
   {
     slug: "editorial-automation",
-    title: "Editorial operations and blog publishing",
+    title: "Content automation with source-checked publishing",
     short: "Editorial workflow",
     category: "Content operations",
     status: "Solution design",
-    summary: "The steps between a topic suggestion and a reviewed article, with sources checked before anyone presses publish.",
+    summary: "An AI-assisted path from topic to reviewed article, with sources checked before anything is published.",
     tags: ["Outline", "Source review", "Publish decision"],
     problem: "Topics pile up, drafts wait for review, and a confident sentence with no source can reach the website.",
     affected: "Writers, the reviewing editor and readers who trust the article.",
     role,
+    value: "Intended to let a small team publish more consistently without trading away accuracy.",
+    scale: "Each stage keeps its own state, so a queue of articles can move at different speeds and an interrupted job resumes where it stopped.",
     designed: [
       "An outline stage that is agreed before a full draft is written.",
       "A source list where each factual claim points to something checkable.",
@@ -97,15 +104,17 @@ export const solutions: Solution[] = [
   },
   {
     slug: "search-visibility",
-    title: "Search and AI visibility",
+    title: "SEO, AEO and GEO visibility intelligence",
     short: "Search visibility",
     category: "Search",
     status: "Solution design",
-    summary: "Find pages that are hard for search engines and AI answer tools to understand, then show the editorial repair beside the old version.",
+    summary: "Find pages that search engines and AI answer tools struggle to understand, then repair them and compare against the old version.",
     tags: ["SEO", "Answer engines", "Before and after"],
     problem: "A business publishes pages but cannot tell why some are not found, repeat each other or answer a question badly.",
     affected: "Prospective customers who never reach the page, and the team that keeps writing without knowing what helps.",
     role,
+    value: "Intended to direct content effort to the pages where a repair can matter, with each signal reported honestly.",
+    scale: "Crawling and checks can run as scheduled background jobs as the site grows, with a failed page retried on its own.",
     designed: [
       "Technical checks for missing descriptions, duplicate topics and unsupported answers.",
       "A repair view that sets the new version beside the previous one.",
@@ -127,15 +136,17 @@ export const solutions: Solution[] = [
   },
   {
     slug: "enquiry-routing",
-    title: "WhatsApp enquiry routing and sales handoff",
+    title: "Conversational lead qualification and sales handoff",
     short: "Enquiry routing",
     category: "Sales operations",
     status: "Solution design",
-    summary: "Ask an enquirer only what matters, then give a person a short summary so nobody has to ask again.",
+    summary: "WhatsApp enquiries are asked only what matters, then handed to a person with a short summary.",
     tags: ["Consent", "Human handoff", "Fictional contacts"],
     problem: "Enquiries arrive at all hours, details are asked twice and some are never answered.",
     affected: "The person enquiring and the sales team piecing together what was said.",
     role,
+    value: "Intended to get prospects a faster, better informed human reply, without asking them the same thing twice.",
+    scale: "Enquiries are queued and matched by identifier, so a busy period or a resent message does not lose or duplicate a lead.",
     designed: [
       "Different questions for an individual learner and for a team.",
       "A handoff summary that states what is known and what is not.",
@@ -157,15 +168,17 @@ export const solutions: Solution[] = [
   },
   {
     slug: "marketing-analytics",
-    title: "Marketing analytics and attribution",
+    title: "Campaign analytics and attribution intelligence",
     short: "Attribution",
     category: "Analytics",
     status: "Solution design",
-    summary: "Connect a campaign to a visit, a request and a confirmed outcome, and be honest about what cannot be connected.",
+    summary: "Connect a campaign to a visit, a request and a confirmed outcome, and be clear about what cannot be connected.",
     tags: ["Funnel", "De-duplication", "Unknown sources"],
     problem: "Reports count clicks and forms, but nobody can say which activity led to a sale, or whether it did.",
     affected: "Whoever decides where next month's budget goes.",
     role,
+    value: "Intended to give whoever sets the budget a figure they can reconcile with actual sales.",
+    scale: "Events are stored once and reports are rebuilt from them, so a new channel or a corrected rule does not corrupt past data.",
     designed: [
       "One record per person's journey from campaign to outcome.",
       "Duplicate events counted once.",

@@ -39,8 +39,8 @@ export function Organisations() {
     <section className="section wrap split" aria-labelledby="orgs">
       <h2 id="orgs" className="display">Organisations I’ve <em>worked with</em></h2>
       <div>
-        <ul className="orgs">{organisations.map((o) => <li key={o}>{o}</li>)}</ul>
-        <p>I’ve worked directly with business teams to understand their requirements, shape proposals, agree on scope and close engagements. I stay involved in the technical decisions that turn those conversations into working software.</p>
+        <ul className="orgs">{organisations.map((o) => <li key={o.name}>{o.name}{o.detail && <span>{o.detail}</span>}</li>)}</ul>
+        <p>My work with these organisations has covered both sides of a project: identifying opportunities, client communication and requirement gathering, feasibility and proposals, presentations, commercial discussions and closure, then solution design and the technical decisions behind it.</p>
       </div>
     </section>
   );

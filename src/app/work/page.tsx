@@ -7,7 +7,7 @@ import { engagement } from "@/content/solutions";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Business solutions, products and engineering experiments, with the status of each.",
+  description: "Enterprise AI solution designs, the Baagupadu product and engineering projects, each with its status.",
   alternates: { canonical: "/work/" },
 };
 
@@ -15,11 +15,11 @@ export default function Work() {
   return (
     <>
       <PageHead crumbs={[["/", "Home"], ["/work/", "Work"]]} title="Work, with" accent="its status attached.">
-        <p>Business solutions first, then the product and engineering projects behind them.</p>
+        <p>Client solution design first, then my product and the engineering projects behind it.</p>
       </PageHead>
       <div className="wrap section">
         <aside className="engagement" id="engagement">
-          <p className="meta">{engagement.client} engagement</p>
+          <p className="meta">{engagement.client}, {engagement.context}</p>
           <h2>{engagement.title}</h2>
           <p>{engagement.statement} {engagement.milestone} {engagement.note}</p>
           <p><Link href="/solutions/">See the walk-through and the five stories</Link></p>

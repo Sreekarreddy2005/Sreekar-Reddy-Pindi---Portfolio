@@ -21,7 +21,7 @@ export const projects: Project[] = [
     title: "Baagupadu",
     type: "Product",
     status: "Flagship product",
-    summary: "A multi-agent companion for self-reflection and career exploration.",
+    summary: "My flagship product: a multi-agent companion for self-reflection and career exploration.",
     tags: ["LangGraph", "FastAPI", "pgvector", "Next.js"],
     href: "/work/baagupadu/",
   },
@@ -33,7 +33,7 @@ export const projects: Project[] = [
     summary: s.summary,
     tags: s.tags,
     href: `/solutions/${s.slug}/`,
-    engagement: "CyberAscent engagement",
+    engagement: "CyberAscent, US-based client",
   })),
   {
     id: "ai-workspace",

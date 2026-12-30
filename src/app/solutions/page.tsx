@@ -5,8 +5,8 @@ import { Contact } from "@/components/Contact";
 import { engagement, sharedLayer } from "@/content/solutions";
 
 export const metadata: Metadata = {
-  title: "Business solutions",
-  description: "Five marketing workflow solutions: campaign review, publishing, search visibility, enquiry routing and attribution.",
+  title: "Enterprise AI business solutions",
+  description: "AI marketing automation designed for a US-based client: campaigns, content, search visibility, lead qualification and attribution.",
   alternates: { canonical: "/solutions/" },
 };
 

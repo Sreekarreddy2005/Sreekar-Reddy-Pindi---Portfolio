@@ -537,3 +537,7 @@ summary { cursor: pointer; font-weight: 600; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Longer positioning copy */
+.orgs li span { display: block; margin-top: 4px; font: 400 14px/1.55 var(--sans); letter-spacing: 0; color: var(--muted); }
+.footer-role { margin-block: 4px 18px; font-size: 14px; }

@@ -8,7 +8,7 @@ import { ProfileLinks } from "@/components/Icons";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "How Sreekar Reddy Pindi works: business discovery, solution design, implementation, review and measurement.",
+  description: "Sreekar Reddy Pindi, Enterprise AI Solutions Specialist: client engagements in India and the US, multi-agent systems, Baagupadu and published research.",
   alternates: { canonical: "/about/" },
 };
 
@@ -18,7 +18,7 @@ export default function About() {
   return (
     <>
       <PageHead crumbs={[["/", "Home"], ["/about/", "About"]]} title="I design the system and" accent="the decisions around it.">
-        <p>{person.name}. {person.role}. {person.companyRole}.</p>
+        <p>{person.name}. {person.headline}. {person.companyRole}.</p>
       </PageHead>
       <div className="wrap section about">
         {hasPhoto ? (
@@ -31,13 +31,19 @@ export default function About() {
           <div className="monogram" aria-hidden><span>SRP</span></div>
         )}
         <div>
-          <p className="big">I’m an AI solutions architect in India and a co-founder of Baagupadu. I build AI systems for business workflows.</p>
-          <p>I start by watching where work waits: a draft nobody has approved, an enquiry nobody has answered, a report nobody trusts. Then I decide what a plain rule can handle, where a model helps and where a person must still decide.</p>
-          <p>I care about the unglamorous parts, because they decide whether a system is used: what happens when a step fails, who can approve what, and how anyone would know it is working.</p>
-          <h2>What I work with</h2>
-          <p>Agent orchestration with LangGraph, retrieval over PostgreSQL with pgvector, Python services with FastAPI, and web interfaces in TypeScript with React and Next.js.</p>
+          <p className="big">I help businesses decide what AI should do for them, and then make that decision work in software. My work sits where commercial questions meet engineering ones.</p>
+          <p>Most AI projects go wrong before any model is chosen: the problem is vague, nobody owns the approval step, or the data the system needs is not there. So I begin with the business. I talk to the people who make decisions and the people who do the work, map the process as it really runs and ask what a better result would be worth.</p>
+          <h2>Client work</h2>
+          <p>I have worked with Indian and US-based businesses across the engagement cycle: spotting opportunities, gathering requirements, judging technical and commercial feasibility, preparing proposals, presenting and demonstrating them, discussing terms and designing the solution.</p>
+          <p>For CyberAscent, a US-based cybersecurity training business, I designed an AI-assisted marketing workflow covering campaigns, publishing, search visibility, enquiry handling and analytics, and worked on it through its Wave 4 development milestone. The design choice that matters most is simple: nothing speaks for the business until a named person has approved that exact version.</p>
+          <h2>Product and leadership</h2>
+          <p>I am Co-Founder and Chief AI Architect at Baagupadu, a multi-agent companion for self-reflection and career exploration. I am responsible for how it plans a reply, what it remembers, which checks must happen before it speaks and which can safely run afterwards.</p>
+          <h2>Engineering judgement</h2>
+          <p>I use several agents only when work splits into parts that can each be checked. I work with LangGraph for orchestration, PostgreSQL with pgvector for retrieval, FastAPI for services and React and Next.js for interfaces. I care about failure handling, repeatable testing and clear approval, because those decide whether a system is trusted.</p>
+          <h2>Where I can help</h2>
+          <p>Marketing and content automation, search visibility, conversational AI and lead management, business analytics, knowledge and retrieval systems, decision support and custom AI products.</p>
           <h2>Research and writing</h2>
-          <p>I study practical questions in applied AI and databases, and write about what I learn while building. See the <Link href="/research/">research</Link> and the <Link href="/writing/">articles</Link>.</p>
+          <p>My paper on AI Skill Mapper, a system for skill gap analysis and career pathing, is published by Springer in Frontiers in Robotics (ECoR 2026). See the <Link href="/research/">research</Link> and the <Link href="/writing/">articles</Link>.</p>
           <p className="actions"><Link className="button" href="/contact/">Discuss a project</Link></p>
           <ProfileLinks />
         </div>

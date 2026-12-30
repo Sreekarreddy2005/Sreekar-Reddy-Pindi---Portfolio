@@ -12,7 +12,7 @@ import { ProfileLinks } from "@/components/Icons";
 import { Motion } from "@/components/Motion";
 import { personSchema } from "@/lib/schema";
 
-const description = "I design and build AI systems for business workflows: review, routing, measurement and the software around them.";
+const description = "Enterprise AI solutions for businesses: opportunity assessment, solution design, multi-agent systems and delivery. Client work with Indian and US-based companies.";
 
 export const metadata: Metadata = {
   metadataBase: siteUrl ? new URL(siteUrl) : undefined,
@@ -45,6 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="footer">
           <div className="wrap">
             <p className="footer-name">{person.name}</p>
+            <p className="footer-role">{person.headline}</p>
             <nav aria-label="Footer">
               <Link href="/solutions/">Solutions</Link>
               <Link href="/work/">Work</Link>

@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.DS_Store
+
+# Private material: never commit
+originals/
+REVIEW.local.md
+Sreekar-Portfolio-Claude-Code.md
+*.pdf
+private/
+references/
+site-build.tar.gz
